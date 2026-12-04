@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
- 
+ #fix #6
 class Observer(ABC):
     @abstractmethod
     def update(self, event): ...
